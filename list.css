@@ -1,0 +1,95 @@
+body{
+	font-family:arial; 	
+	background-color:#1B0033;
+}
+/*order*/
+.all{
+	margin:60px 30px 0px 20px;
+	background-color:silver;
+	height:650px;	
+}
+#main-n{
+	font-size:60px;
+	color:white;
+	background-color:gray;
+	height:80px;
+}
+.order{
+	background-color:red;
+	margin-bottom:100px;
+	margin-left:20px;
+	padding:8px 0px 16px 0px;
+	float:left;
+	border-radius:10px;
+	border:1px solid aqua;
+}
+.OL{
+	margin:0px 0px 0px 80px;
+	font-size:35px;
+	color:white;
+	
+}
+.o1{
+	margin-bottom:30px;
+	font-size:17px;
+	
+}
+.oh{
+	background-color:white;
+	padding:30px 160px 114px 50px;
+	margin:0px 0px 0px 1px;
+}
+/*unorder*/
+.unorder{
+	background-color:orange;
+	margin-left:20px;
+	padding:7px 0px 15px 0px;
+	float:left;
+	border-radius:10px;
+	border:1px solid aqua;
+}
+.UL{
+	margin:0px 80px 0px 80px;
+	font-size:35px;
+	color:white;
+	
+}
+.uh{
+	background-color:white;
+	padding:5px 120px 65px 50px;
+	margin:0px 0px 0px 0px;
+	
+}
+.u1{
+	margin:30px 0px 31px 0px;
+	font-size:16px;
+	
+}
+/*description list*/
+.des{
+	background-color:deepskyblue;
+	margin-left:20px;
+	padding:10px 0px 0px 0px;
+	float:left;
+	border-radius:10px;
+	border:1px solid aqua;
+}
+.dl{
+	margin:0px 0px 17px 90px;
+	font-size:34px;
+	color:white;
+
+}
+.dh{
+	background-color:white;
+	padding:3px 0px 20px 20px;
+
+}
+.d1{
+	margin:0px 60px 18px 20px;
+	font-size:17px;
+	
+}
+.DT{
+	color:red;
+}
